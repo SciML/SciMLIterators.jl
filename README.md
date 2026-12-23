@@ -1,6 +1,6 @@
 # SciMLIterators.jl
 
-[![Build Status](https://github.com/SciML/SciMLIterators.jl/workflows/CI/badge.svg)](https://github.com/SciML/SciMLIterators.jl/actions?query=workflow%3ACI)
+[![Build Status](https://github.com/SciML/SciMLIterators.jl/actions/workflows/Tests.yml/badge.svg)](https://github.com/SciML/SciMLIterators.jl/actions/workflows/Tests.yml)
 [![codecov](https://codecov.io/gh/SciML/SciMLIterators.jl/branch/master/graph/badge.svg)](https://codecov.io/gh/SciML/SciMLIterators.jl)
 
 Iterator utilities for [SciML](https://sciml.ai/) solution and integrator objects. Provides convenience iterators for stepping through ODE/SDE/DDE solutions and integrators.
