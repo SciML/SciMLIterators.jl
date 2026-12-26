@@ -16,8 +16,6 @@ function Base.iterate(integrator::GenericIntegrator, state::Int = 1)
     return integrator, state + 1
 end
 
-Base.length(integrator::GenericIntegrator) = length(integrator.states)
-
 struct GenericSolution <: SciMLBase.AbstractTimeseriesSolution{Float64, 1, Vector{Float64}}
     u::Vector{Float64}
     t::Vector{Float64}

@@ -29,8 +29,6 @@ function Base.iterate(integrator::_PrecompileIntegrator, state::Int = 1)
     return integrator, state + 1
 end
 
-Base.length(integrator::_PrecompileIntegrator) = length(integrator.states)
-
 function SciMLBase.step!(integrator::_PrecompileIntegrator, dt)
     integrator.t += dt
     integrator.u = integrator.t^2
